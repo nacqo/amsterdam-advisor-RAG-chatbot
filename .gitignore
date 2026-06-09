@@ -1,0 +1,28 @@
+# Secrets — never commit
+**/.env
+.env
+
+# Python
+**/venv/
+**/__pycache__/
+*.pyc
+**/.pytest_cache/
+
+# Vector store (regenerate with: python backend/ingest.py)
+**/chroma_db/
+
+# Source PDFs / scratch downloads
+data/raw/
+
+# Node / Next.js
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+
+# OS / editor
+.DS_Store
+*.swp
+.vscode/
+.idea/
+*.tsbuildinfo
